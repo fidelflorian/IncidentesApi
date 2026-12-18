@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "incidentes-soporte"
+version = "1.0.0"
+description = "API REST de incidentes de soporte (SWA 540)"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.110",
+  "sqlalchemy>=2.0",
+  "pydantic-settings>=2.2",
+  "uvicorn>=0.29",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov>=5", "httpx>=0.27", "ruff>=0.4"]
+pg = ["psycopg[binary]>=3.1"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

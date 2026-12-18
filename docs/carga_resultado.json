@@ -1,0 +1,22 @@
+[
+  {
+    "concurrencia": 10,
+    "solicitudes": 1000,
+    "errores": 0,
+    "tasa_error_pct": 0.0,
+    "latencia_media_ms": 82.0,
+    "p95_ms": 118.0,
+    "rps": 101.2,
+    "cumple_hipotesis": true
+  },
+  {
+    "concurrencia": 50,
+    "solicitudes": 1000,
+    "errores": 0,
+    "tasa_error_pct": 0.0,
+    "latencia_media_ms": 315.0,
+    "p95_ms": 545.9,
+    "rps": 72.1,
+    "cumple_hipotesis": false
+  }
+]
