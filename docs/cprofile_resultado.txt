@@ -1,22 +1,22 @@
-         561349 function calls (559491 primitive calls) in 0.539 seconds
+         561349 function calls (559491 primitive calls) in 0.434 seconds
 
    Ordered by: cumulative time
    List reduced from 433 to 14 due to restriction <14>
 
    ncalls  tottime  percall  cumtime  percall filename:lineno(function)
-      300    0.002    0.000    0.539    0.002 C:\Users\fflorian\.kiro\crew\workspace\swa540\app\domain\services.py:52(listar)
-      300    0.021    0.000    0.538    0.002 C:\Users\fflorian\.kiro\crew\workspace\swa540\app\infra\repository.py:47(listar)
-    15000    0.083    0.000    0.179    0.000 C:\Users\fflorian\.kiro\crew\workspace\swa540\app\infra\repository.py:14(_a_dominio)
-      600    0.013    0.000    0.173    0.000 C:\Python312\Lib\site-packages\sqlalchemy\orm\loading.py:216(chunks)
-    15000    0.045    0.000    0.119    0.000 C:\Python312\Lib\site-packages\sqlalchemy\orm\loading.py:1077(_instance)
-      300    0.001    0.000    0.099    0.000 C:\Python312\Lib\site-packages\sqlalchemy\orm\session.py:2647(scalars)
-      300    0.003    0.000    0.098    0.000 C:\Python312\Lib\site-packages\sqlalchemy\orm\session.py:2283(_execute_internal)
-      300    0.001    0.000    0.086    0.000 C:\Python312\Lib\site-packages\sqlalchemy\orm\context.py:357(orm_execute_statement)
-      300    0.001    0.000    0.068    0.000 C:\Python312\Lib\site-packages\sqlalchemy\engine\base.py:1450(execute)
-      300    0.000    0.000    0.067    0.000 C:\Python312\Lib\site-packages\sqlalchemy\sql\elements.py:525(_execute_on_connection)
-      300    0.003    0.000    0.067    0.000 C:\Python312\Lib\site-packages\sqlalchemy\engine\base.py:1664(_execute_clauseelement)
-   150300    0.050    0.000    0.050    0.000 C:\Python312\Lib\site-packages\sqlalchemy\orm\attributes.py:558(__get__)
-      300    0.002    0.000    0.044    0.000 C:\Python312\Lib\site-packages\sqlalchemy\engine\base.py:1813(_execute_context)
-    60300    0.023    0.000    0.042    0.000 C:\Python312\Lib\enum.py:713(__call__)
+      300    0.001    0.000    0.435    0.001 C:\Users\fflorian\Documents\MATERIALES DE ESTUDIO\Maestria Arquitetura\modulo5\IncidentesApi\app\domain\services.py:52(listar)
+      300    0.016    0.000    0.434    0.001 C:\Users\fflorian\Documents\MATERIALES DE ESTUDIO\Maestria Arquitetura\modulo5\IncidentesApi\app\infra\repository.py:47(listar)
+    15000    0.069    0.000    0.147    0.000 C:\Users\fflorian\Documents\MATERIALES DE ESTUDIO\Maestria Arquitetura\modulo5\IncidentesApi\app\infra\repository.py:14(_a_dominio)
+      600    0.011    0.000    0.144    0.000 C:\Python312\Lib\site-packages\sqlalchemy\orm\loading.py:216(chunks)
+    15000    0.037    0.000    0.099    0.000 C:\Python312\Lib\site-packages\sqlalchemy\orm\loading.py:1077(_instance)
+      300    0.001    0.000    0.076    0.000 C:\Python312\Lib\site-packages\sqlalchemy\orm\session.py:2647(scalars)
+      300    0.002    0.000    0.075    0.000 C:\Python312\Lib\site-packages\sqlalchemy\orm\session.py:2283(_execute_internal)
+      300    0.001    0.000    0.066    0.000 C:\Python312\Lib\site-packages\sqlalchemy\orm\context.py:357(orm_execute_statement)
+      300    0.000    0.000    0.052    0.000 C:\Python312\Lib\site-packages\sqlalchemy\engine\base.py:1450(execute)
+      300    0.000    0.000    0.052    0.000 C:\Python312\Lib\site-packages\sqlalchemy\sql\elements.py:525(_execute_on_connection)
+      300    0.002    0.000    0.052    0.000 C:\Python312\Lib\site-packages\sqlalchemy\engine\base.py:1664(_execute_clauseelement)
+   150300    0.041    0.000    0.041    0.000 C:\Python312\Lib\site-packages\sqlalchemy\orm\attributes.py:558(__get__)
+    60300    0.019    0.000    0.034    0.000 C:\Python312\Lib\enum.py:713(__call__)
+      300    0.000    0.000    0.034    0.000 C:\Python312\Lib\site-packages\sqlalchemy\engine\cursor.py:2376(_fetchall_impl)
 
 

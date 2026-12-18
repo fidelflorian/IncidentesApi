@@ -4,9 +4,9 @@
     "solicitudes": 1000,
     "errores": 0,
     "tasa_error_pct": 0.0,
-    "latencia_media_ms": 82.0,
-    "p95_ms": 118.0,
-    "rps": 101.2,
+    "latencia_media_ms": 46.5,
+    "p95_ms": 61.6,
+    "rps": 177.9,
     "cumple_hipotesis": true
   },
   {
@@ -14,9 +14,9 @@
     "solicitudes": 1000,
     "errores": 0,
     "tasa_error_pct": 0.0,
-    "latencia_media_ms": 315.0,
-    "p95_ms": 545.9,
-    "rps": 72.1,
+    "latencia_media_ms": 192.4,
+    "p95_ms": 328.1,
+    "rps": 124.4,
     "cumple_hipotesis": false
   }
 ]
